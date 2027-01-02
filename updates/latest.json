@@ -1,0 +1,18 @@
+{
+  "version": "2.15.0",
+  "notes": "Coffee time ☕ Tap the coffee corner in the kitchen, choose a drink, and sit down together. Answer a small question in writing or out loud, or just sit.\nEvening light for the rooms, in the room's menu.\nRamadan furniture, and you can now place the treasures from your presents in the rooms: move them and change their size.\nYou can take away the couch and more of the furniture, and the Qur'an has its own shelf on the wall.\nSleep you write down now fills her rest, and she gets tired slowly, like in real life.\nVoice notes now work on Android: the phone asks for the microphone the first time.\nA Help button in More.",
+  "pub_date": "2027-01-02T01:22:40.533Z",
+  "platforms": {
+    "windows-aarch64": {
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVUOHdnaTgrQTJzVkNkNk9lb0F4UWxFV25YcHRaYnhrVEJXa3FRSm05aHhFVmJBaUpweTVNVU9wQ3BRS0YyODBLVXphNzBBRGVSOVdreTJKOU5tN1FTQkQ1NFRYMmdDaWd3PQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk4ODUyNTI4CWZpbGU6SnVsbmFyeV8yLjE1LjBfYXJtNjQtc2V0dXAuZXhlCXZlcnNpb246Mi4xNS4wCkhZSGVuZUFmQlV1dmZrT1VaNkF2YWZmQTRvcTdzcnRsSFZSVnZLbldybkFYT3hLemJ2OG8rbzlmdGdKdTFUeUF2N1k5MW0rYUZ4VzJoY1NOQkF2a0NnPT0K",
+      "url": "https://baraahch.github.io/dear-diary/updates/julnary-arm64-setup.exe?v=2.15.0"
+    },
+    "windows-x86_64": {
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVUOHdnaTgrQTJzVk5CS3dMZ3UzOFJqVmtTanVnOEdxaG5rKzhCSFZYd2xnY1JlUkVqQkpMVWJXMGtjMDlxT1NyKzNqbkZQVWg1R0VESWVVSWZUcTl3a3RmelJ4Z0YrNGdnPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk4ODUyODA1CWZpbGU6SnVsbmFyeV8yLjE1LjBfeDY0LXNldHVwLmV4ZQl2ZXJzaW9uOjIuMTUuMAp4N2VWcUx1OGg1Zi91bHY3bzZmR2hQMmNHd2Z5MGN2ZGx3dnNibS9FMG1xZ3lFR2FhYnFtUm1QQUlISkJtRllvRUhiZFpiR2NLMm8rRGFZVUI4ZUZDQT09Cg==",
+      "url": "https://baraahch.github.io/dear-diary/updates/julnary-x64-setup.exe?v=2.15.0"
+    }
+  },
+  "android": {
+    "url": "https://baraahch.github.io/dear-diary/updates/julnary-android.apk?v=2.15.0"
+  }
+}
